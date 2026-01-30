@@ -1,0 +1,16 @@
+{
+    "name": "notas-proxy-inverso",
+    "version": "1.0.0",
+    "description": "Aplicación de notas con Login y MongoDB detrás de un Proxy Inverso",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "dev": "nodemon app.js"
+    },
+    "dependencies": {
+        "express": "^4.22.1",
+        "mongodb": "^6.21.0"
+    },
+    "author": "Kledydev",
+    "license": "ISC"
+}

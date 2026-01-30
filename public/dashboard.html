@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Notas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="dashboard-body">
+    <nav class="glass-nav">
+        <h2>Mis Notas</h2>
+        <button onclick="logout()" class="logout-btn">Cerrar Sesión</button>
+    </nav>
+
+    <main class="dashboard-container">
+        <section class="glass-card new-note-section">
+            <h3>Nueva Nota</h3>
+            <form id="note-form">
+                <input type="text" id="note-title" placeholder="Título de la nota" required>
+                <textarea id="note-content" placeholder="Contenido de la nota..." required></textarea>
+                <button type="submit" class="save-btn">Guardar Nota</button>
+            </form>
+        </section>
+
+        <section id="notes-list" class="notes-grid">
+            </section>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

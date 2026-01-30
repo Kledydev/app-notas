@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notas Pro - Login</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <h1 id="auth-title">Bienvenido</h1>
+            <p>Ingresa tus credenciales para continuar</p>
+            
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit" id="auth-btn" class="main-btn">Login</button>
+            </form>
+
+            <div class="auth-options">
+                <span onclick="showAuth('login')">Login</span> | 
+                <span onclick="showAuth('register')">Registrarse</span>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

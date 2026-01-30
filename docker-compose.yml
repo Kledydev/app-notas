@@ -1,0 +1,22 @@
+version: '3.8'
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: mongodb_notas
+    ports:
+      - "27017:27017"
+    volumes:
+      - data-db:/data/db # Persistencia requerida por rúbrica
+
+  app:
+    build: .
+    container_name: app_notas
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongodb
+    environment:
+      - MONGO_URL=mongodb://mongodb:27017/notas_db
+
+volumes:
+  data-db:
